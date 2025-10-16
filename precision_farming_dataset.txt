@@ -1,0 +1,899 @@
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for clay soil?
+
+### Response:
+English: Clay soil is suitable for crops like rice and sugarcane. Ensure proper soil management and nutrient balance for high yield.
+Hindi: clay soil फसलों जैसे rice and sugarcane के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for loamy soil?
+
+### Response:
+English: Loamy soil is suitable for crops like wheat and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: loamy soil फसलों जैसे wheat and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for sandy soil?
+
+### Response:
+English: Sandy soil is suitable for crops like millets and peanuts. Ensure proper soil management and nutrient balance for high yield.
+Hindi: sandy soil फसलों जैसे millets and peanuts के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for black cotton soil?
+
+### Response:
+English: Black cotton soil is suitable for crops like cotton and maize. Ensure proper soil management and nutrient balance for high yield.
+Hindi: black cotton soil फसलों जैसे cotton and maize के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for red soil?
+
+### Response:
+English: Red soil is suitable for crops like groundnut and sorghum. Ensure proper soil management and nutrient balance for high yield.
+Hindi: red soil फसलों जैसे groundnut and sorghum के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for saline soil?
+
+### Response:
+English: Saline soil is suitable for crops like barley and spinach. Ensure proper soil management and nutrient balance for high yield.
+Hindi: saline soil फसलों जैसे barley and spinach के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for humid weather?
+
+### Response:
+English: Humid weather is suitable for crops like paddy and banana. Ensure proper soil management and nutrient balance for high yield.
+Hindi: humid weather फसलों जैसे paddy and banana के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for dry weather?
+
+### Response:
+English: Dry weather is suitable for crops like millets and pulses. Ensure proper soil management and nutrient balance for high yield.
+Hindi: dry weather फसलों जैसे millets and pulses के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for low rainfall?
+
+### Response:
+English: Low rainfall is suitable for crops like pearl millet and pigeon pea. Ensure proper soil management and nutrient balance for high yield.
+Hindi: low rainfall फसलों जैसे pearl millet and pigeon pea के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
+
+### Query:
+What are the best crops for excess rainfall?
+
+### Response:
+English: Excess rainfall is suitable for crops like rice and jute. Ensure proper soil management and nutrient balance for high yield.
+Hindi: excess rainfall फसलों जैसे rice and jute के लिए उपयुक्त है। उच्च उपज के लिए उचित मिट्टी प्रबंधन और पोषक तत्वों का संतुलन बनाए रखें।
+
+###
